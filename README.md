@@ -4,6 +4,17 @@
 
 目标：从自然语言硬件需求生成可编辑的 `.eprj3` 工程，执行结构化校验，自动修订并输出可复现的设计证据。
 
+## 项目文档
+
+- [产品需求文档（PRD）](docs/PRD.md)
+- [架构说明](docs/architecture.md)
+- [赛事规则与提交清单](docs/contest-rules.md)
+- [Agent 协作规则](AGENTS.md)
+- [贡献指南](CONTRIBUTING.md)
+- [代码规范](CODE_STYLE.md)
+
+其他 Agent 在开始工作前必须阅读 [AGENTS.md](AGENTS.md)。
+
 ## 当前阶段
 
 - [ ] 探针嘉立创 EDA CLI 能力
