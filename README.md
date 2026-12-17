@@ -8,6 +8,7 @@
 
 - [产品需求文档（PRD）](docs/PRD.md)
 - [架构说明](docs/architecture.md)
+- [嘉立创 EDA CLI 能力探针](docs/TECHNOLOGY-PROBE.md)
 - [赛事规则与提交清单](docs/contest-rules.md)
 - [Agent 协作规则](AGENTS.md)
 - [贡献指南](CONTRIBUTING.md)
